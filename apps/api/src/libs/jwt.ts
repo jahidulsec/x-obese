@@ -30,7 +30,7 @@ export class JWT {
       },
       refresh: {
         key: refreshSecret,
-        expiresInSec: 7* 24 * 60 * 60, // 7 days
+        expiresInSec:3 * 30 * 24 * 60 * 60, // 3 * 30 days
       },
     }[type];
   }
