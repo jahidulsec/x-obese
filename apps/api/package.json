@@ -12,6 +12,7 @@
     "@repo/validator": "*",
     "@t3-oss/env-core": "^0.13.11",
     "hono": "^4.13.1",
+    "impala-sms": "^2.0.1",
     "node-ical": "^0.27.1",
     "zod": "^4.6.7"
   },

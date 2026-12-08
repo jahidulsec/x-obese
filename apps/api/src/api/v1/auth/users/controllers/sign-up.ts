@@ -6,6 +6,7 @@ import * as userService from "../../../../../services/user-profile.ts";
 import * as authService from "../../../../../services/auth.ts";
 import { apiResponse } from "../../../../../libs/response.ts";
 import { sendSMS } from "../../../../../libs/sms.ts";
+import { smsService } from "../../../../../services/sms.ts";
 
 const userSignUp = new Hono();
 
@@ -54,7 +55,9 @@ userSignUp.post(
 
     // avoid test number
     if (created.mobile) {
-      sendSMS(created.mobile, message).catch((err) => console.error(err));
+      smsService
+        .sendOtp(validatedData.mobile, message)
+        .catch((err) => console.error(err));
     }
 
     const responseData = {
