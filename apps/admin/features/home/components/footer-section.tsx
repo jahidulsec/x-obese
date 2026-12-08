@@ -1,7 +1,7 @@
 import { Logo } from "@/components/shared/logo/logo";
 import { Section } from "@/components/shared/section/section";
-import { Button } from "@/components/ui/button";
-import { ArrowUpRight, Download, Mail } from "lucide-react";
+import { ArrowUpRight, Mail } from "lucide-react";
+import { DownloadAppMenu } from "./download-app-menu";
 import Link from "next/link";
 import React from "react";
 
@@ -56,13 +56,10 @@ export default function FooterSection() {
                 </h2>
                 <p className="text-ink/70">Start today, stay fit forever.</p>
               </div>
-              <Button
-                size={"lg"}
+              <DownloadAppMenu
+                align="end"
                 className="h-13 shrink-0 rounded-full bg-ink px-7 text-base font-semibold text-white hover:bg-ink/85"
-              >
-                <Download />
-                Download App
-              </Button>
+              />
             </div>
           </div>
 

@@ -1,6 +1,7 @@
 import { Section } from "@/components/shared/section/section";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Download, Flame, Footprints } from "lucide-react";
+import { ArrowRight, Flame, Footprints } from "lucide-react";
+import { DownloadAppMenu } from "./download-app-menu";
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
@@ -137,13 +138,7 @@ export default function HeroSection() {
           </p>
 
           <div className="animate-fade-up flex flex-col gap-3 [animation-delay:240ms] sm:flex-row">
-            <Button
-              size={"lg"}
-              className="h-13 rounded-full bg-brand-accent px-7 text-base font-semibold text-ink hover:bg-brand-accent/90"
-            >
-              <Download />
-              Download App
-            </Button>
+            <DownloadAppMenu className="h-13 rounded-full bg-brand-accent px-7 text-base font-semibold text-ink hover:bg-brand-accent/90" />
             <Button
               size={"lg"}
               variant={"ghost"}

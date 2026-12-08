@@ -1,6 +1,6 @@
 import { Section } from "@/components/shared/section/section";
-import { Button } from "@/components/ui/button";
-import { Download, MapPin, Smartphone } from "lucide-react";
+import { MapPin, Smartphone } from "lucide-react";
+import { DownloadAppMenu } from "./download-app-menu";
 import Image from "next/image";
 import React from "react";
 
@@ -91,13 +91,9 @@ export default function MarathonSection() {
               ))}
             </ul>
 
-            <Button
-              size={"lg"}
-              className="mt-2 h-13 w-fit rounded-full bg-brand-accent px-7 text-base font-semibold text-ink hover:bg-brand-accent/90"
-            >
-              <Download />
+            <DownloadAppMenu className="mt-2 h-13 w-fit rounded-full bg-brand-accent px-7 text-base font-semibold text-ink hover:bg-brand-accent/90">
               Join a challenge
-            </Button>
+            </DownloadAppMenu>
           </div>
 
           <div className="relative mx-auto">

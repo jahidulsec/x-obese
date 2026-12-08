@@ -10,7 +10,8 @@ import {
   SheetTrigger,
 } from "@/components/ui/sheet";
 import { cn } from "@/lib/utils";
-import { ArrowUpRight, Download, Menu } from "lucide-react";
+import { ArrowUpRight, Menu } from "lucide-react";
+import { DownloadAppMenu } from "./download-app-menu";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import React from "react";
@@ -87,13 +88,10 @@ export default function Navbar() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <Button
-            size={"lg"}
+          <DownloadAppMenu
+            align="end"
             className="hidden rounded-full bg-brand-accent px-5 font-semibold text-ink hover:bg-brand-accent/90 sm:inline-flex"
-          >
-            <Download />
-            Download App
-          </Button>
+          />
 
           <Sheet>
             <SheetTrigger
@@ -130,13 +128,7 @@ export default function Navbar() {
                   ))}
                 </ul>
               </nav>
-              <Button
-                size={"lg"}
-                className="mt-6 h-12 w-full rounded-full bg-brand-accent text-base font-semibold text-ink hover:bg-brand-accent/90"
-              >
-                <Download />
-                Download App
-              </Button>
+              <DownloadAppMenu className="mt-6 h-12 w-full rounded-full bg-brand-accent text-base font-semibold text-ink hover:bg-brand-accent/90" />
             </SheetContent>
           </Sheet>
         </div>
