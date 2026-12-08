@@ -33,4 +33,4 @@ We typically respond within **24–48 hours** during business hours:
 
 We’re always looking to improve. If you have ideas or suggestions, please send them to [feedback@xobese.com](mailto:feedback@xobese.com).
 
-Thank you for being part of the FitLife community!
+Thank you for being part of the X-Obese community!

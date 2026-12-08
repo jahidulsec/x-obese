@@ -1,6 +1,6 @@
-_Last Updated: [July 20, 2025]_
+_Last Updated: July 20, 2025_
 
-Thank you for choosing to be part of our community at **[X-obese App]** ("**we**", "**us**", or "**our**"). We are committed to protecting your personal information and your right to privacy.
+Thank you for choosing to be part of our community at **X-Obese App** ("**we**", "**us**", or "**our**"). We are committed to protecting your personal information and your right to privacy.
 
 By using our fitness app, you agree to the terms outlined in this Privacy Policy.
 
@@ -76,7 +76,7 @@ We may update this Privacy Policy from time to time. We will notify you of signi
 If you have questions or concerns about this Privacy Policy, please contact us at:
 
 **X-obese App**  
-Email: [support@xobese.com](mailto:support@X-obeseapp.com)  
+Email: [support@xobese.com](mailto:support@xobese.com)  
 Website: [https://www.xobese.com](https://www.xobese.com)
 
 ---

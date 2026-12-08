@@ -1,20 +1,43 @@
 "use client";
 
+import { cn } from "@/lib/utils";
 import React, { useEffect, useState } from "react";
 import ReactMarkdown from "react-markdown";
-import  "./styles.css";
 
-const MarkdownViewer = ({ url }: { url: string }) => {
-  const [content, setContent] = useState("");
+const MarkdownViewer = ({
+  url,
+  className,
+}: {
+  url: string;
+  className?: string;
+}) => {
+  const [content, setContent] = useState<string | null>(null);
 
   useEffect(() => {
     fetch(url)
       .then((res) => res.text())
-      .then(setContent);
+      .then(setContent)
+      .catch(() => setContent(""));
   }, [url]);
 
+  if (content === null) {
+    return (
+      <div className="flex min-h-60 w-full max-w-prose flex-col gap-3" aria-busy>
+        {Array.from({ length: 6 }).map((_, i) => (
+          <div
+            key={i}
+            className="h-4 animate-pulse rounded-full bg-muted"
+            style={{ width: `${90 - (i % 3) * 15}%` }}
+          />
+        ))}
+      </div>
+    );
+  }
+
   return (
-    <div className={`flex flex-col gap-4 md-container min-h-[15rem]`}>
+    <div
+      className={cn("prose prose-neutral dark:prose-invert", className)}
+    >
       <ReactMarkdown>{content}</ReactMarkdown>
     </div>
   );
